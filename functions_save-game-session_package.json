@@ -1,0 +1,12 @@
+{
+  "name": "save-game-session",
+  "version": "1.0.0",
+  "description": "Appwrite function to save a completed game session and award tokens.",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-appwrite": "^11.0.0"
+  }
+}
